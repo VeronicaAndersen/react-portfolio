@@ -12,7 +12,7 @@ const LandingSection = () => {
   return (
     <div className="h-fit flex flex-col justify-center items-center text-center px-6" id="landing">
       <img
-        src={require("../images/Veronica.PNG")}
+        src={require("../images/Veronica.JPG")}
         alt="Veronica Andersen"
         className="w-40 h-40 rounded-full mb-6 object-cover"
       />
